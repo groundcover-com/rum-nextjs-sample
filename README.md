@@ -1,7 +1,6 @@
 # groundcover RUM Integration Example
 
-This repository demonstrates integrating groundcover's Real User Monitoring (RUM) SDK into a React and Vite application.
-
+This repository demonstrates integrating groundcover's Real User Monitoring (RUM) SDK into a Next.js application.
 
 ## Resources
 
