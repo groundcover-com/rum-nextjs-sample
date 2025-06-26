@@ -3,12 +3,7 @@
 import groundcover from "@groundcover/browser";
 import { useEffect } from "react";
 
-groundcover.init({
-  options: {
-    enableCompression: false,
-    debug: true,
-  },
-});
+groundcover.init();
 
 export function GroundcoverRum() {
   useEffect(() => {
