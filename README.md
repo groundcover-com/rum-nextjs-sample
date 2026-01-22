@@ -8,7 +8,7 @@ This repository demonstrates integrating groundcover's Real User Monitoring (RUM
 
 ## Quick Start
 
-1. [Find your groundcover DSN and API Key](https://docs.groundcover.com/architecture/incloud-managed/ingestion-endpoints#prerequisites)
+1. [Find your groundcover DSN and API Key]([https://docs.groundcover.com/architecture/incloud-managed/ingestion-endpoints#prerequisites](https://docs.groundcover.com/integrations/data-sources/opentelemetry/sending-from-an-opentelemetry-collector#manual-configuration))
 
 2. Install the SDK
 ```bash
